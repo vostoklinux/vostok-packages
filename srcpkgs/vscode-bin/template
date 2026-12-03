@@ -1,6 +1,6 @@
 # Template file for 'vscode-bin'
 pkgname=vscode-bin
-version=1.138.0
+version=1.149.0
 revision=1
 archs="x86_64"
 wrksrc="VSCode-linux-x64"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:Microsoft-EULA"
 homepage="https://code.visualstudio.com"
 distfiles="https://update.code.visualstudio.com/${version}/linux-x64/stable>code-${version}.tar.gz"
-checksum=59fb0f88eab2fe2e3a053ac020e18fcb2b5c113d255e41c82d26302b675d580c
+checksum=f1ded37104f5e121d475256593bf47de8863ad404237e8c7110d8edf54e19d46
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
