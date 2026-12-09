@@ -1,6 +1,6 @@
 # Template file for 'vfox'
 pkgname=vfox
-version=1.0.12
+version=1.1.1
 revision=1
 archs="x86_64"
 wrksrc="vfox-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://github.com/version-fox/vfox"
 distfiles="https://github.com/version-fox/vfox/releases/download/v${version}/vfox_${version}_linux_x86_64.deb"
-checksum=7cca1751ac73067d90ea216928874e822c31df333e0d05c28a37a55c8fac0985
+checksum=aa01a81b0db29c96bf1fea138d4d8619c90a462248789977de2e9c682d2e66f9
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
