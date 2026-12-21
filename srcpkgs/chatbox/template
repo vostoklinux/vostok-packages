@@ -1,6 +1,6 @@
 # Template file for 'chatbox'
 pkgname=chatbox
-version=1.23.3
+version=1.25.1
 revision=1
 archs="x86_64"
 wrksrc="chatbox-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://chatboxai.app/"
 distfiles="https://download.chatboxai.app/releases/Chatbox-${version}-x86_64.AppImage"
-checksum=8a4e5807224e51f01bf045e8be17793ff9f878dd87c7af6d2884b9fe111ff4c4
+checksum=dd5607c8f1423fbd1ea7205bc8a0c9774672e69285a02cbf7ba71ebb41629f9d
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
