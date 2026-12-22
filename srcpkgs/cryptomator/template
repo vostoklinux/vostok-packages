@@ -1,6 +1,6 @@
 # Template file for 'cryptomator'
 pkgname=cryptomator
-version=1.19.3
+version=1.20.0
 revision=1
 archs="x86_64"
 wrksrc="cryptomator-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://cryptomator.org/"
 distfiles="https://github.com/cryptomator/cryptomator/releases/download/${version}/cryptomator_${version}-0ppa1_amd64.deb"
-checksum=26e5dd69b6f40fca85e96823172aa31c05474b7282914ac73677f056ceae814f
+checksum=0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
