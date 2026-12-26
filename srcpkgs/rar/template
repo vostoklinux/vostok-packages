@@ -1,6 +1,6 @@
 # Template file for 'rar'
 pkgname=rar
-version=7.23
+version=7.30
 revision=1
 archs="x86_64"
 wrksrc="rar"
@@ -9,7 +9,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="custom:RAR"
 homepage="https://www.rarlab.com"
 distfiles="https://www.rarlab.com/rar/rarlinux-x64-${version//./}.tar.gz"
-checksum=759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588
+checksum=34831e28e6171ec02c2c099d84062740160835db0b81c9a4935d472163bfa3da
 noshlibs=yes
 noverifyrdeps=yes
 nopie=yes
