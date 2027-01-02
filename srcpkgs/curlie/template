@@ -1,6 +1,6 @@
 # Template file for 'curlie'
 pkgname=curlie
-version=1.8.2
+version=1.9.0
 revision=1
 archs="x86_64"
 wrksrc="curlie-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://curlie.io/"
 distfiles="https://github.com/rs/curlie/releases/download/v${version}/curlie_${version}_linux_amd64.deb"
-checksum=547b9b0a5c21105ecfd543c93af9d098b9fe9867ae4288531f307adf39d86626
+checksum=f6228e5ca4eb3bb18e964451ecb985eb5e14c5be75e42bb7299c26e550d6a3fb
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes

@@ -1,6 +1,6 @@
 # Template file for 'handy-bin'
 pkgname=handy-bin
-version=0.9.7
+version=0.10.4
 revision=1
 archs="x86_64"
 wrksrc="handy-${version}"
@@ -9,7 +9,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/cjpais/Handy"
 distfiles="https://github.com/cjpais/Handy/releases/download/v${version}/Handy_${version}_amd64.deb"
-checksum=1f10585c478622c611abc120858ed7caf635a2c54b122fe2905018e71f25f123
+checksum=5577493611b2c44d2b2c611d26a594c543e3523eea0d0b2bddd55b330c1fa79a
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes

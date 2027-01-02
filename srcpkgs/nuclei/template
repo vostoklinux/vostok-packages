@@ -1,6 +1,6 @@
 # Template file for 'nuclei'
 pkgname=nuclei
-version=3.11.1
+version=3.12.0
 revision=1
 archs="x86_64"
 wrksrc="nuclei-${version}"
@@ -10,7 +10,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="MIT"
 homepage="https://github.com/projectdiscovery/nuclei"
 distfiles="https://github.com/projectdiscovery/nuclei/releases/download/v${version}/nuclei_${version}_linux_amd64.zip"
-checksum=ea63d4ae232808cd7c6bc00d0142428e231fab59dae01042246097d195835ab6
+checksum=c318e4758b7a7771db2bda1ecb196b9017ca6b2e23d9e54914280de97d8ea09c
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes

@@ -1,6 +1,6 @@
 # Template file for 'hiddify'
 pkgname=hiddify
-version=4.1.1
+version=6.5.0
 revision=1
 archs="x86_64"
 hostmakedepends="tar xz zstd"
@@ -11,7 +11,7 @@ maintainer="cybarchitect <cybarchitect@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://hiddify.com"
 distfiles="https://github.com/hiddify/hiddify-app/releases/download/v${version}/Hiddify-Debian-x64.deb"
-checksum=e622abd15f7d4410c5655f3fdcd0fa9300944666fa40ac22761f06f93020f10e
+checksum=35d4773dd636c2543f777374186fcd5d48d3e83f29c0d82a2bdcd172a6034b8d
 nopie=yes
 noverifyrdeps=yes
 disable_shlib_provides=yes
